@@ -20,26 +20,26 @@ Provide actionable insights through interactive visualizations.
 
 > PSQL
 
- Average Healthcare Cost
- Cost by Gender
- Cost by Smoking Status
- Cost by Region
- Cost by Age
- Highest Cost Patients
- Cost by Number of Children
- Top Regions by Total Medical Cost
- Create Age Group
+- Average Healthcare Cost
+- Cost by Gender
+- Cost by Smoking Status
+- Cost by Region
+- Cost by Age
+- Highest Cost Patients
+- Cost by Number of Children
+- Top Regions by Total Medical Cost
+- Create Age Group
 
 > PYTHON
 
-  missing values
-  age group
-  bmi category
-  correlation
-  healthcare cost distribution
-  smoking imapct
-  region analysis
-  BMI vs Charges 
+-  missing values
+-  age group
+-  bmi category
+-  correlation
+-  healthcare cost distribution
+-  smoking imapct
+-  region analysis
+-  BMI vs Charges 
   
 > POWER BI 
 
