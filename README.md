@@ -1,9 +1,11 @@
 # Healthcare-Cost-Analysis
 
-Project Overview
+> PROJECT OVERVIEW
+
 This project analyzes healthcare expenses and identifies the factors that influence medical costs. The dashboard provides insights into patient demographics, BMI categories, smoking habits, age groups, and regional healthcare spending patterns.
 
-Business Problem
+> BUSINESS PROBLEM 
+
 Healthcare providers and insurance companies need to understand the key factors driving healthcare costs. Rising medical expenses make it important to identify high-cost patient segments and cost-related risk factors.
 
 > PROJECT OBJECTIVE
@@ -15,7 +17,9 @@ Measure the effect of smoking on healthcare costs.
 Provide actionable insights through interactive visualizations.
 
 > TOOLS USED
+
 > PSQL
+
  Average Healthcare Cost
  Cost by Gender
  Cost by Smoking Status
@@ -25,18 +29,19 @@ Provide actionable insights through interactive visualizations.
  Cost by Number of Children
  Top Regions by Total Medical Cost
  Create Age Group
+
 > PYTHON
-      
-Power BI
-Excel / CSV
-SQL
-Data Analytics
-Dashboard KPIs
-Total Patients
-Total Healthcare Cost
-Average Healthcare Cost
-Average Age
-Average BMI
+
+  missing values
+  age group
+  bmi category
+  correlation
+  healthcare cost distribution
+  smoking imapct
+  region analysis
+  BMI vs Charges 
+  
+> POWER BI 
 
 > DASHBOARD INSIGHTS
 
@@ -54,7 +59,8 @@ Healthcare spending varies across different regions.
 
 > DASHBOARD PREVIEW
 
-Images/Dashboard_Overview.png
+<img width="1432" height="802" alt="healthcare cost analysis" src="https://github.com/user-attachments/assets/3d9d6699-69ca-4c95-803e-05e3236b3ef4" />
+
 
 > CONCLUSION
 
@@ -63,3 +69,4 @@ The analysis shows that smoking, obesity, and increasing age are the primary dri
 > AUTHOR
 
 Abhishek Yadav
+Data Analyst | Power BI Developer | SQL | Python | Data Visualization Enthusiast
